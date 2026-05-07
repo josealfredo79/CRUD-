@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!--
+  ╔══════════════════════════════════════════════════════╗
+  ║  INSTRUCCIONES DE CONFIGURACIÓN                      ║
+  ║  1. Copia este archivo y renómbralo a: App.config    ║
+  ║  2. Rellena los valores con tus credenciales MySQL   ║
+  ║  3. NUNCA subas App.config con contraseñas a GitHub  ║
+  ╚══════════════════════════════════════════════════════╝
+-->
+<configuration>
+    <startup>
+        <supportedRuntime version="v4.0" sku=".NETFramework,Version=v4.7.2" />
+    </startup>
+
+    <appSettings>
+        <add key="db_server"   value="localhost" />
+        <add key="db_port"     value="3306" />
+        <add key="db_name"     value="edumanager" />
+        <add key="db_user"     value="root" />
+        <add key="db_password" value="TU_PASSWORD_AQUI" />
+    </appSettings>
+
+</configuration>

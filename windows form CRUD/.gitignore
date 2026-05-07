@@ -1,0 +1,65 @@
+## =====================================================
+##  .gitignore — EduManager (C# Windows Forms .NET 4.7.2)
+## =====================================================
+
+# ── Visual Studio ──────────────────────────────────────
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# ── Compilados y binarios ──────────────────────────────
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.exe
+*.dll
+*.pdb
+*.cache
+*.ilk
+*.meta
+*.obj
+
+# ── NuGet ──────────────────────────────────────────────
+packages/
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+nuget.exe
+
+# ── Archivos de publicación ────────────────────────────
+[Pp]ublish/
+PublishProfiles/
+*.pubxml
+*.pubxml.user
+*.publishsettings
+
+# ── Resharper / Rider ──────────────────────────────────
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+.idea/
+
+# ── Windows ────────────────────────────────────────────
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ── Credenciales y configuración sensible ─────────────
+# App.config se versiona SIN contraseñas reales.
+# Copia App.config.example y completa tus datos locales.
+# NO subas contraseñas reales a GitHub.
+
+# ── Archivos temporales ────────────────────────────────
+*.tmp
+*.temp
+*.bak
+*.orig
+*.swp
+*~
